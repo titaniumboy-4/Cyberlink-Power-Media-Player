@@ -195,4 +195,4 @@ This repository serves as the official landing page for CyberLink Power Media Pl
 **Get the most recent version of CyberLink Power Media Player today!**
 
 ---
-**Last updated:** 2026-12-21 12:45:16 UTC
+**Last updated:** 2026-12-21 21:32:23 UTC
